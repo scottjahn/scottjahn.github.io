@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scott Jahn</title>
-<meta name="description" content="Coding projects by Scott Jahn — two stats trackers, three browser games, a chess trainer, a prize-drawing app, and a pile of Advent of Code solutions.">
+<meta name="description" content="Coding projects by Scott Jahn — browser games, stats trackers, a chess trainer, a prize-drawing app, and a pile of Advent of Code solutions.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⌘</text></svg>">
 <style>
   :root {
@@ -119,6 +119,8 @@
     vertical-align: 2px;
   }
 
+  .tag + .tag { margin-left: .35rem; }
+
   .links {
     display: flex;
     flex-wrap: wrap;
@@ -153,10 +155,9 @@
   <header>
     <h1>Scott Jahn</h1>
     <p class="tagline">
-      A few things I (well mostly Claude ;) ) build in my spare time — stats trackers for
-      pickleball and Dominion, three browser games (two of which also ship as Android apps),
-      a trainer for my own chess mistakes, a weighted prize-drawing app, and my yearly
-      Advent of Code solutions.
+      A few things I (well mostly Claude ;) ) build in my spare time — browser games (several
+      also on Android), stats trackers for pickleball and Dominion, a trainer for my own chess
+      mistakes, a weighted prize-drawing app, and my yearly Advent of Code solutions.
     </p>
   </header>
 
@@ -180,7 +181,7 @@
       </li>
 
       <li class="card">
-        <h3>Power of 2 <span class="tag">Game</span></h3>
+        <h3>Power of 2 <span class="tag">Game</span> <span class="tag">Android</span></h3>
         <p>
           A number-merge puzzle: swipe matching tiles together to build bigger ones. Written
           as an offline-capable PWA — one page, no framework, playable from the browser or
@@ -194,7 +195,7 @@
       </li>
 
       <li class="card">
-        <h3>World of War <span class="tag">Game</span></h3>
+        <h3>World of War <span class="tag">Game</span> <span class="tag">Android</span></h3>
         <p>
           A 2D top-down autobattler in the spirit of <em>Totally Accurate Battle Simulator</em>.
           Both sides buy and place an army against a shared budget, then the battle runs itself
@@ -225,6 +226,52 @@
       </li>
 
       <li class="card">
+        <h3>Frontline 1944 <span class="tag">Game</span> <span class="tag">Android</span></h3>
+        <p>
+          A 3D World War II battle on land, at sea and in the air. Fly, drive and sail for the
+          Allies — planes, tanks, helicopters, ships and submarines — in twelve-minute battles
+          that pick up where the last one left off. Kills and captures earn credits for
+          permanent unlocks, and the enemy fields whatever tiers you've unlocked. Plays with
+          mouse and keyboard or touch.
+        </p>
+        <div class="links">
+          <a href="https://scottjahn.github.io/Frontline1944/">Play</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://github.com/scottjahn/Frontline1944">Source</a>
+        </div>
+      </li>
+
+      <li class="card">
+        <h3>Wolf Fight <span class="tag">Game</span> <span class="tag">Android</span></h3>
+        <p>
+          A 3D third-person pack battler: join the Arctic or the Jungle pack, design your
+          wolf — fur, markings, eyes, build, even fluff — and drive the rival pack off the field
+          with pounces and rally howls. The customisation is looks only; every wolf fights
+          the same.
+        </p>
+        <div class="links">
+          <a href="https://scottjahn.github.io/WolfFight/">Play</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://github.com/scottjahn/WolfFight">Source</a>
+        </div>
+      </li>
+
+      <li class="card">
+        <h3>Accord of Stars <span class="tag">Game</span></h3>
+        <p>
+          A turn-based space 4X in the browser, in the spirit of the late-'90s galactic
+          strategy classics: five asymmetric powers, a galaxy of minor races to absorb,
+          protect or conquer, and wars won as often through spies and treaties as through
+          fleets. Designed so a standard game actually finishes, in four to six hours.
+        </p>
+        <div class="links">
+          <a href="https://scottjahn.github.io/Accord/">Play</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://github.com/scottjahn/Accord">Source</a>
+        </div>
+      </li>
+
+      <li class="card">
         <h3>Dominion Scores</h3>
         <p>
           Score tracker for our <em>Dominion</em> games. Because a 40-point win means nothing
@@ -241,7 +288,7 @@
       </li>
 
       <li class="card">
-        <h3>Chess Mistake Trainer</h3>
+        <h3>Chess Mistake Trainer <span class="tag">Android</span></h3>
         <p>
           Drill the moves you actually got wrong. Import your chess.com games, let Stockfish
           find your mistakes, record the move you should have played, and practise those
