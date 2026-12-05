@@ -48,5 +48,15 @@
         "B5:4B:C2:81:E6:A8:AD:54:B1:A9:5F:EA:C7:2B:A5:F8:3D:F2:96:92:F0:D3:75:80:29:BC:A5:6C:38:9A:83:93"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.scottjahn.cityboy",
+      "sha256_cert_fingerprints": [
+        "80:37:56:3A:FF:B7:C6:1E:4F:00:81:7E:F1:8F:05:B3:99:B6:56:44:39:F7:B3:DD:F9:23:9C:54:44:A8:41:18"
+      ]
+    }
   }
 ]
