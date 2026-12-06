@@ -58,5 +58,15 @@
         "80:37:56:3A:FF:B7:C6:1E:4F:00:81:7E:F1:8F:05:B3:99:B6:56:44:39:F7:B3:DD:F9:23:9C:54:44:A8:41:18"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.scottjahn.fcb",
+      "sha256_cert_fingerprints": [
+        "F5:F3:80:1A:FD:87:DE:75:21:0B:CC:1B:8D:1A:53:45:90:DD:7B:43:3C:53:0D:F9:26:B0:24:52:20:A4:67:A1"
+      ]
+    }
   }
 ]
