@@ -68,5 +68,15 @@
         "F5:F3:80:1A:FD:87:DE:75:21:0B:CC:1B:8D:1A:53:45:90:DD:7B:43:3C:53:0D:F9:26:B0:24:52:20:A4:67:A1"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.scottjahn.dragonrider",
+      "sha256_cert_fingerprints": [
+        "23:4B:C6:CC:12:15:B0:6B:19:2F:02:31:91:84:36:21:C4:E5:80:E4:3C:58:8F:A4:6E:76:A1:B7:1D:47:F1:12"
+      ]
+    }
   }
 ]
