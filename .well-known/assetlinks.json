@@ -88,5 +88,35 @@
         "77:D8:A5:FD:9B:2E:E4:7E:4D:B7:E9:00:88:0C:10:85:5F:90:99:E9:BC:0C:B0:A8:59:78:62:1C:69:81:A3:5E"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.scottjahn.pindrop",
+      "sha256_cert_fingerprints": [
+        "C0:2F:0C:73:C8:9B:49:32:A7:65:9D:D6:97:A6:07:A1:19:9F:EA:B3:15:4C:03:E9:30:CE:9B:D9:5A:DB:14:6D"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.scottjahn.gatecrasher",
+      "sha256_cert_fingerprints": [
+        "84:26:F1:EE:C9:A2:CB:6D:57:66:FA:76:70:13:18:F8:86:0E:C1:42:AA:DD:E4:C3:4E:C3:1A:17:5E:C0:95:4D"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.scottjahn.pvpparadise",
+      "sha256_cert_fingerprints": [
+        "8A:A1:EC:5E:C0:6A:87:27:8F:C6:DB:3E:00:D1:DF:67:DA:11:68:80:EB:52:3F:58:B7:80:C9:80:63:E0:16:32"
+      ]
+    }
   }
 ]
