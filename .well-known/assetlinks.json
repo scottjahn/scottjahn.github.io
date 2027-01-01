@@ -118,5 +118,15 @@
         "8A:A1:EC:5E:C0:6A:87:27:8F:C6:DB:3E:00:D1:DF:67:DA:11:68:80:EB:52:3F:58:B7:80:C9:80:63:E0:16:32"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.scottjahn.stackable",
+      "sha256_cert_fingerprints": [
+        "18:76:8E:0F:30:D2:CD:30:E0:6D:CA:6F:83:C2:61:C6:8B:7A:3B:FD:3E:5D:FE:F7:39:F3:73:57:DD:AD:0D:E8"
+      ]
+    }
   }
 ]
